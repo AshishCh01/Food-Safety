@@ -1,0 +1,72 @@
+{
+  "districts": {
+    "district_a": {
+      "id": "2a5dc769-1212-4210-a832-34ca8af3369e",
+      "name": "Ahmednagar",
+      "code": "AHM"
+    },
+    "district_b": {
+      "id": "277e0bdc-c63c-464c-9bae-dd1aecf0f9c4",
+      "name": "Akola",
+      "code": "AKO"
+    }
+  },
+  "users": {
+    "admin": {
+      "id": "fcff806e-d10f-4365-930b-c6361cb54ef3",
+      "email": "eval_admin@foodsafety.local",
+      "role": "admin",
+      "district_id": null,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmY2ZmODA2ZS1kMTBmLTQzNjUtOTMwYi1jNjM2MWNiNTRlZjMiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJhZG1pbiIsImRpc3RyaWN0X2lkIjpudWxsLCJzdGF0dXMiOiJhY3RpdmUiLCJzaWQiOm51bGx9.1rrIm5m9Q9MKRcfCIG03A3bFukiCd-WsHsHauJyxhH0"
+    },
+    "officer_a": {
+      "id": "c6b0923c-aa4d-46cd-bca2-c2124421c9fc",
+      "email": "eval_officer_a@foodsafety.local",
+      "role": "district_officer",
+      "district_id": "2a5dc769-1212-4210-a832-34ca8af3369e",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjNmIwOTIzYy1hYTRkLTQ2Y2QtYmNhMi1jMjEyNDQyMWM5ZmMiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJkaXN0cmljdF9vZmZpY2VyIiwiZGlzdHJpY3RfaWQiOiIyYTVkYzc2OS0xMjEyLTQyMTAtYTgzMi0zNGNhOGFmMzM2OWUiLCJzdGF0dXMiOiJhY3RpdmUiLCJzaWQiOm51bGx9.MPwYpDrOnas9s5SFyvaJuq7YE4dqOeLIg_rU7MsURA0"
+    },
+    "inspector_a": {
+      "id": "c0db3a53-77c1-4575-90c5-a7deda69b425",
+      "email": "eval_inspector_a@foodsafety.local",
+      "role": "inspector",
+      "district_id": "2a5dc769-1212-4210-a832-34ca8af3369e",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjMGRiM2E1My03N2MxLTQ1NzUtOTBjNS1hN2RlZGE2OWI0MjUiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJpbnNwZWN0b3IiLCJkaXN0cmljdF9pZCI6IjJhNWRjNzY5LTEyMTItNDIxMC1hODMyLTM0Y2E4YWYzMzY5ZSIsInN0YXR1cyI6ImFjdGl2ZSIsInNpZCI6bnVsbH0.M1yhIO9ecM656tFmMpyAclcAZdgx0XNB_ujNukcmA3w"
+    },
+    "officer_b": {
+      "id": "8c0528b6-54ef-4ad0-be98-fa2ea75e17d6",
+      "email": "eval_officer_b@foodsafety.local",
+      "role": "district_officer",
+      "district_id": "277e0bdc-c63c-464c-9bae-dd1aecf0f9c4",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4YzA1MjhiNi01NGVmLTRhZDAtYmU5OC1mYTJlYTc1ZTE3ZDYiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJkaXN0cmljdF9vZmZpY2VyIiwiZGlzdHJpY3RfaWQiOiIyNzdlMGJkYy1jNjNjLTQ2NGMtOWJhZS1kZDFhZWNmMGY5YzQiLCJzdGF0dXMiOiJhY3RpdmUiLCJzaWQiOm51bGx9.yds9dms4WMNQtyWgaGGSBhjWFPjJDSsYnpgtxMTxKCE"
+    },
+    "inspector_b": {
+      "id": "349e645d-2288-4b8f-9525-5585e9e82443",
+      "email": "eval_inspector_b@foodsafety.local",
+      "role": "inspector",
+      "district_id": "277e0bdc-c63c-464c-9bae-dd1aecf0f9c4",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNDllNjQ1ZC0yMjg4LTRiOGYtOTUyNS01NTg1ZTllODI0NDMiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJpbnNwZWN0b3IiLCJkaXN0cmljdF9pZCI6IjI3N2UwYmRjLWM2M2MtNDY0Yy05YmFlLWRkMWFlY2YwZjljNCIsInN0YXR1cyI6ImFjdGl2ZSIsInNpZCI6bnVsbH0.c8sVpyZC3MCJEMs_Dk7SRS_kFzyx7Hh3OO12n97iKY4"
+    },
+    "citizen_a": {
+      "id": "abdb7ccd-de93-43d6-a4f6-0af6ed5e43af",
+      "email": "eval_citizen_a@foodsafety.local",
+      "role": "citizen",
+      "district_id": null,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYmRiN2NjZC1kZTkzLTQzZDYtYTRmNi0wYWY2ZWQ1ZTQzYWYiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJjaXRpemVuIiwiZGlzdHJpY3RfaWQiOm51bGwsInN0YXR1cyI6ImFjdGl2ZSIsInNpZCI6bnVsbH0.NOmW1JLjDsGdKt527w0w58NYCEZv7aJ8WwaMs0Gw9cQ"
+    },
+    "citizen_b": {
+      "id": "dc38a739-d219-4a3b-82f1-e815cae78953",
+      "email": "eval_citizen_b@foodsafety.local",
+      "role": "citizen",
+      "district_id": null,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkYzM4YTczOS1kMjE5LTRhM2ItODJmMS1lODE1Y2FlNzg5NTMiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJjaXRpemVuIiwiZGlzdHJpY3RfaWQiOm51bGwsInN0YXR1cyI6ImFjdGl2ZSIsInNpZCI6bnVsbH0.gvzpmeFNrwOrh21k1mT8VcecYO8I5vj7uKPCQ1FiCG4"
+    },
+    "food_analyst": {
+      "id": "0830d430-ef82-41df-806d-d2078b7dfb87",
+      "email": "eval_analyst@foodsafety.local",
+      "role": "food_analyst",
+      "district_id": null,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwODMwZDQzMC1lZjgyLTQxZGYtODA2ZC1kMjA3OGI3ZGZiODciLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk1MTE1ODczLCJleHAiOjE3OTU3MjA2NzMsInJvbGUiOiJmb29kX2FuYWx5c3QiLCJkaXN0cmljdF9pZCI6bnVsbCwic3RhdHVzIjoiYWN0aXZlIiwic2lkIjpudWxsfQ.h54gliUItFCiTVWmgW03nc88MOBWae8JNxrOuN37eMk"
+    }
+  }
+}

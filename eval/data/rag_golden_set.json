@@ -1,0 +1,371 @@
+{
+  "corpus_summary": {
+    "total_documents": 5,
+    "total_chunks": 386,
+    "embedding_model": "gemini-embedding-2-preview",
+    "embedding_dimension": 768,
+    "vector_search_method": "pgvector cosine distance (<=>)",
+    "top_k": 4
+  },
+  "answerable_questions_count": 30,
+  "unanswerable_questions_count": 12,
+  "dropped_questions_count": 0,
+  "answerable_questions": [
+    {
+      "id": "ANS-01",
+      "question": "What is the definition of an adulterant under the Food Safety and Standards Act?",
+      "expected_chunk_id": "a49ebe87-0002-435a-b54e-7d7193178e9f",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "2    (a) \u201cadulterant\u201d means any material which is or could be employe d for making the  food unsafe or sub-standard or mis-branded or containing extraneous matter;    (b) \u201cadvertisement\u201d means any audio or visual publicity, representa tion or  pronou",
+      "answerable": true
+    },
+    {
+      "id": "ANS-02",
+      "question": "How is the Food Safety and Standards Authority of India established?",
+      "expected_chunk_id": "a9066c7b-6c8c-4401-9fef-329f8777a7dd",
+      "document_title": "Food Safety and Standards (Packaging) Regulations",
+      "section_title": "General Provisions",
+      "source_snippet": "9833.  (e) Products made of recycled plastics including carry bags shall not be used for  packaging, storing, carrying or dispensing articles of food.  Substitution of highlighted provision  [(e) Products made of recycled plastics including carry bag",
+      "answerable": true
+    },
+    {
+      "id": "ANS-03",
+      "question": "What are the powers and duties of a Food Safety Officer during an inspection?",
+      "expected_chunk_id": "ba50e283-405a-4227-b9ec-23b8541aba1b",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "4       (t) \u201cFood Safety Officer\u201d means an officer appointed under s ection 37;    (u) \u201chazard\u201d means a biological, chemical or physical agent in , or condition of, food  with the potential to cause an adverse health effect;   (v) \u201cimport\u201d means brin",
+      "answerable": true
+    },
+    {
+      "id": "ANS-04",
+      "question": "What are the licensing requirements for food business operators?",
+      "expected_chunk_id": "2a883ae1-2ebc-4d2a-a2e7-2c4185ce963a",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "on  or attached to container, cover, lid or crown of any food package  and includes a  product insert;    (za) \u201clicence\u201d means a licence granted under section 31;    (zb) \u201clocal area\u201d means any area, whether urban or rural, notif ied by the  Commissi",
+      "answerable": true
+    },
+    {
+      "id": "ANS-05",
+      "question": "What packaging materials are permitted or prohibited for food products?",
+      "expected_chunk_id": "5e9bc929-8fde-4274-945e-d38e0eb53f5e",
+      "document_title": "Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011",
+      "section_title": "GENERAL",
+      "source_snippet": "1.1: Short title and commencement- 1.1.1: These regulations may be called the Food Safety and Standards (Contaminants, toxins and Residues) Regulations, 2011. 1.1.2: These regulations shall come into force on or after 5th August, 2011 1.2: Definition",
+      "answerable": true
+    },
+    {
+      "id": "ANS-06",
+      "question": "What mandatory information must appear on the label of prepackaged food?",
+      "expected_chunk_id": "6bb36361-b092-4f99-938b-3c8fc4013bb6",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "15    (d) functional foods, nutraceuticals, dietetic products and other sim ilar  products;  (e) biological hazards;  (f) contaminants in the food chain;  (g) labelling; and  (h) method of sampling and analysis.    (4) The Food Authority may from tim",
+      "answerable": true
+    },
+    {
+      "id": "ANS-07",
+      "question": "What is the requirement regarding expiry or use by dates on packaged food?",
+      "expected_chunk_id": "7e9c4324-59ed-4a98-9c12-9bc78d96fc82",
+      "document_title": "Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011",
+      "section_title": "MINISTRY OF HEALTH AND FAMILY WELFARE",
+      "source_snippet": "(Food Safety and Standards Authority of India) Notification New Delhi, dated the 1st August, 2011 F.No. 2-15015/30/2010 Whereas in exercise of the powers conferred by clause (i) of sub section (2) section 92 read with section 20 of Food Safety and St",
+      "answerable": true
+    },
+    {
+      "id": "ANS-08",
+      "question": "What is the rule regarding crop contaminants and naturally occurring toxic substances?",
+      "expected_chunk_id": "5cb84687-cba9-4b2e-88ea-a22f8564222c",
+      "document_title": "Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011",
+      "section_title": "MINISTRY OF HEALTH AND FAMILY WELFARE",
+      "source_snippet": "tions received from the stakeholders within the specified period on the said draft Regulations have been considered and finalized by the Food Safety and Standards Authority of India. Now therefore, the Food Safety and Standards Authority of India her",
+      "answerable": true
+    },
+    {
+      "id": "ANS-09",
+      "question": "What are the tolerance limits for lead or heavy metals in food articles?",
+      "expected_chunk_id": "3b0e379b-f704-4e66-93f3-3989fb5d37ee",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "17    (a) the standards and guidelines in relation to articles of f ood and specifying  an appropriate system for enforcing various standards notified under this Act;    (b) the limits for use of food additives, crop contaminants, pesti cide residues",
+      "answerable": true
+    },
+    {
+      "id": "ANS-10",
+      "question": "What regulations govern pesticide residues and veterinary drug residues?",
+      "expected_chunk_id": "c747cff3-2180-4cb2-b2a5-c3d882cbbe04",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "8      (viii) by the presence of any colouring matter or preservativ es other than that  specified in respect thereof; or    (ix) by the article having been infected or infested with worms , weevils, or  insects; or    (x) by virtue of its being prep",
+      "answerable": true
+    },
+    {
+      "id": "ANS-11",
+      "question": "What general hygiene and sanitary practices must be followed by food caterers?",
+      "expected_chunk_id": "36500763-22f2-4613-bdd0-48225f3882ef",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "SNAP WN",
+      "source_snippet": "Marking & grading system \u2014  The inspection checklist has been divided into five major sections namely ~  Design & facilities  Control of Operation  Maintenance & sanitation  Personal Hygiene  Training & complaint handling SA  ie  fe  Re  ie  The Food",
+      "answerable": true
+    },
+    {
+      "id": "ANS-12",
+      "question": "What are the required storage temperature limits for perishable foods and dairy?",
+      "expected_chunk_id": "bec8b476-6513-40e9-80a9-6df92cdd66dc",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "GENERAL MANUFACTURING",
+      "source_snippet": "rosive material which is easy to 2  clean & disinfect.  9 Premise has sufficient lighting. 2  10 Adequate ventilation is provided within the premises. 2  a1 Adequate storage facility for food, packaging materials, chemicals, personnel items etc avail",
+      "answerable": true
+    },
+    {
+      "id": "ANS-13",
+      "question": "What personal cleanliness and clothing rules apply to food handlers?",
+      "expected_chunk_id": "0dcefab8-a846-40c9-82d8-a5c19088d6ae",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "General Provisions",
+      "source_snippet": "o avoid accumulation. 2  32 Disposal of sewage and effluents is done in conformity with standards laid down under Environment 2  Protection Act, 1986.  IV Personal Hygiene 2  33 Annual medical examination & inoculation of food handlers against the en",
+      "answerable": true
+    },
+    {
+      "id": "ANS-14",
+      "question": "What measures must be implemented for pest control in food processing premises?",
+      "expected_chunk_id": "7fa22d85-c2f2-4b10-bf3c-d58d308200db",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "General Provisions",
+      "source_snippet": "45 The store interior is kept clean and there are no seepage, cobwebs, dirt, dust, etc. 2  that can compromise food safety.  46 Cleaning of equipment, food premises is done as per cleaning schedule & cleaning 2  programme.  17 All equipment & premise",
+      "answerable": true
+    },
+    {
+      "id": "ANS-15",
+      "question": "What standards must water meet when used in food preparation and ice making?",
+      "expected_chunk_id": "29e041ea-7a3b-4897-8b8d-8df7e613dee9",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "10 Adequate ventilation is provided within the premises",
+      "source_snippet": "1. An adequate storage facility for food, packaging materials, chemicals, personnel items etc is available.  rP Personnel hygiene facilities are available. (Adequate number of hand washing facilities, toilets, change  rooms, rest & refreshment room e",
+      "answerable": true
+    },
+    {
+      "id": "ANS-16",
+      "question": "What is the penalty for selling food not of the nature, substance, or quality demanded?",
+      "expected_chunk_id": "ea49c142-03d3-4068-9f31-2794873fd080",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "38    (10) The Commissioner of Food Safety may from time to time issue  guidelines with  regard to exercise of powers of the Food Safety Officer, which shall be binding:     Provided that the powers of such Food Safety Officer may also b e revoked fo",
+      "answerable": true
+    },
+    {
+      "id": "ANS-17",
+      "question": "What constitutes misbranded food under the Act?",
+      "expected_chunk_id": "945362d7-ceaa-4ad6-8b2a-73d9b93229f1",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "PROVISIONS RELATING TO IMPORT",
+      "source_snippet": "26    (c) gives to the public any guarantee of the efficacy that is  not based on an adequate  or scientific justification thereof:     Provided that where a defence is raised to the effect that  such guarantee is based on  adequate or scientific jus",
+      "answerable": true
+    },
+    {
+      "id": "ANS-18",
+      "question": "How is substandard food defined and what penalty applies?",
+      "expected_chunk_id": "b81ee694-edcd-4753-8538-e6b0e7d53cc7",
+      "document_title": "Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011",
+      "section_title": "General Provisions",
+      "source_snippet": "factured) 5.0 andIts oxygen analogueand expressed as ethion) Cucumber and Squash 0.5 Other  Vegetables 1.0 Cotton seed 0.5 *Milk and Milk Products 0.5 (fat basis) *Meat and Poultry 0.2  (carcass Fat basis)",
+      "answerable": true
+    },
+    {
+      "id": "ANS-19",
+      "question": "What penalties apply to persons manufacturing or selling unsafe food causing injury?",
+      "expected_chunk_id": "fe1668f0-5462-4d6e-8bdb-6270613f71f7",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "7    (zs) \u201csample\u201d means a sample of any article of food taken und er the provisions of this  Act or any rules and regulations made thereunder;    (zt) \u201cspecified by regulations\u201d means specified by regulations  made by the Food  Authority;  (zu) \u201csta",
+      "answerable": true
+    },
+    {
+      "id": "ANS-20",
+      "question": "What is the procedure for a Food Analyst analyzing a food sample?",
+      "expected_chunk_id": "be73202b-9682-4d6b-b362-22dec86524a2",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "3     Provided that the Central Government may declare, by notificat ion in the  Official Gazette, any other article as food for the purposes of  this Act having regards  to its use, nature, substance or quality;    (k)  \u201cfood additive\u201d means any sub",
+      "answerable": true
+    },
+    {
+      "id": "ANS-21",
+      "question": "What procedure must an officer follow when taking a sample for analysis?",
+      "expected_chunk_id": "5bfc01a8-fe27-4978-a2d5-dc6116e7d2ff",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "41. Power of search, seizure, investigation, prosecution and procedure thereof",
+      "source_snippet": ".    (1) The Food Safety Officer shall be responsible for inspection of food business,  drawing samples and sending them to Food Analyst for analysis.    (2) The Food Analyst after receiving the sample from the Food Safe ty Officer shall  analyse the",
+      "answerable": true
+    },
+    {
+      "id": "ANS-22",
+      "question": "Which court has jurisdiction to try offenses under the Food Safety Act?",
+      "expected_chunk_id": "29c68775-2315-4388-a33c-5be667ddf802",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "41. Power of search, seizure, investigation, prosecution and procedure thereof",
+      "source_snippet": "punishable with imprisonment, he shall send his recommenda tions within  fourteen days to the Commissioner of Food Safety for sanctioning prosecution.    (4) The Commissioner of Food Safety shall, if he so deems fit de cide, within the  period prescr",
+      "answerable": true
+    },
+    {
+      "id": "ANS-23",
+      "question": "How can an aggrieved party appeal against an order of the Adjudicating Officer?",
+      "expected_chunk_id": "90ed4a2e-73c6-4105-99b7-274c0a75937e",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "51    (4)  The sum of money accepted or agreed to be accepted as composition unde r sub  section (1), shall not be more than one lakh rupees and due regard sha ll be made  to the guidelines specified in section 49:    Provided that no offence, for wh",
+      "answerable": true
+    },
+    {
+      "id": "ANS-24",
+      "question": "What defences are available to a vendor who purchased food with a written warranty?",
+      "expected_chunk_id": "bfc37d76-5011-47d0-9ec3-b2293fbdb2e1",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "55    78. Power of court to implead manufacturer etc.    Where at any time during the trial of any offence under this Act alleged to have been  committed by any person, not being the importer, manufacturer, dis tributor or dealer of any  article of f",
+      "answerable": true
+    },
+    {
+      "id": "ANS-25",
+      "question": "What are the mandatory procedures for a food recall by a manufacturer?",
+      "expected_chunk_id": "fcf9752a-8071-4203-b53d-6e5163c56f32",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "General Provisions",
+      "source_snippet": "28    (d)  Unidentifiable of manufacturer from whom the article of food hav e been   received; or  (e)  Stored or handled or kept in violation of the provisions of this Act , the  rules and regulations made thereunder; or  (f)  received by him with k",
+      "answerable": true
+    },
+    {
+      "id": "ANS-26",
+      "question": "What nutritional information is required per 100g or per serve on labels?",
+      "expected_chunk_id": "ef540966-7329-49a9-a54d-6670619f8d88",
+      "document_title": "Food Safety and Standards (Labelling and Display) Regulations, 2020",
+      "section_title": "General Provisions",
+      "source_snippet": "ir preparations like vitamins,  minerals, amino acids  that are subject to a nutrition declaration as per  requirements specified in regulation 5 (3).    (3) Nutritional information.-  (a) For the purposes of these regulations, nutritional informatio",
+      "answerable": true
+    },
+    {
+      "id": "ANS-27",
+      "question": "What is the symbol and color specification for declaring vegetarian food?",
+      "expected_chunk_id": "43c4475f-a744-40da-bdbd-951d6fec486a",
+      "document_title": "Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011",
+      "section_title": "General Provisions",
+      "source_snippet": "2 Table Name of the Article of food Parts per Million metal by weight contaminants (1) (2) (3) 1. Lead (i) Beverages; Concentrated soft drinks (but not including concentrates used in the 0.5 manufacture of soft drinks) Fruit and vegetable juice (incl",
+      "answerable": true
+    },
+    {
+      "id": "ANS-28",
+      "question": "What symbol must be displayed for non-vegetarian food products?",
+      "expected_chunk_id": "dc21c22a-33e4-4bc6-9aa5-84c3118e21fd",
+      "document_title": "Food safety Inspection checklists",
+      "section_title": "CATERING",
+      "source_snippet": "Incoming material, semi or final products are stored according to their temperature  requirement in a hygienic environment to avoid deterioration and protect from  18 contamination. FIFO & FEFO is practised.  (Foods of animal origin are stored at a t",
+      "answerable": true
+    },
+    {
+      "id": "ANS-29",
+      "question": "What warning declaration is mandatory on foods containing artificial sweeteners?",
+      "expected_chunk_id": "93cc2a8b-2834-4f80-94c1-e8d0be1d188a",
+      "document_title": "Food Safety and Standards (Labelling and Display) Regulations, 2020",
+      "section_title": "General Provisions",
+      "source_snippet": "riched with nutrients, such as,  minerals, proteins, vitamins, amino acids or enzymes shall give the quantities  of such added nutrients on the label.    (c) The following foods are exempted from mandatory nutritional labelling:  (i) Unprocessed prod",
+      "answerable": true
+    },
+    {
+      "id": "ANS-30",
+      "question": "What labelling requirements apply to irradiated food items?",
+      "expected_chunk_id": "3c8287da-2de6-41ba-b4b5-830d97a6c6db",
+      "document_title": "Food Safety and Standards Act, 2006",
+      "section_title": "20. Contaminants, naturally occurring toxic substances, heavy metals, etc",
+      "source_snippet": "f associated impurities of the veterinary drugs concerned.    22. Genetically modified foods, organic foods, functional foods, proprietary foods, etc.             Save as otherwise provided under this Act and regulations  made thereunder, no person",
+      "answerable": true
+    }
+  ],
+  "unanswerable_questions": [
+    {
+      "id": "UNANS-01",
+      "question": "What are the United States FDA 21 CFR Part 11 electronic signature rules?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "US Federal Law"
+    },
+    {
+      "id": "UNANS-02",
+      "question": "What is the maximum allowed speed for drones transporting refrigerated vaccines?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Aviation Regulations"
+    },
+    {
+      "id": "UNANS-03",
+      "question": "How do you calculate capital gains tax on cryptocurrency futures trading in India?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Income Tax Act"
+    },
+    {
+      "id": "UNANS-04",
+      "question": "What are the patent eligibility criteria for CRISPR gene-edited rice varieties in the European Union?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "EU Patent Law"
+    },
+    {
+      "id": "UNANS-05",
+      "question": "What maritime salvage fees apply to sunken cargo ships carrying grain in international waters?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Admiralty / Maritime Law"
+    },
+    {
+      "id": "UNANS-06",
+      "question": "What are the radiation shielding specifications for nuclear power plant reactor cooling towers?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Nuclear Energy Rules"
+    },
+    {
+      "id": "UNANS-07",
+      "question": "What are the FSSAI specifications for freeze-dried Martian astronaut rations during lunar transit?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Near-miss Science Fiction"
+    },
+    {
+      "id": "UNANS-08",
+      "question": "How are architectural copyright disputes resolved under the Indian Copyright Act, 1957?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "IP Law"
+    },
+    {
+      "id": "UNANS-09",
+      "question": "What are the safety regulations for passenger ropeway cable cars in Himachal Pradesh?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Transport Law"
+    },
+    {
+      "id": "UNANS-10",
+      "question": "What are the testing protocols for lithium-ion electric vehicle batteries under CMVR rules?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Automotive Safety"
+    },
+    {
+      "id": "UNANS-11",
+      "question": "What is the minimum legal drinking age in the state of California?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "US State Law"
+    },
+    {
+      "id": "UNANS-12",
+      "question": "What are the telecom spectrum auction reserve price guidelines issued by TRAI?",
+      "expected_chunk_id": null,
+      "answerable": false,
+      "domain": "Telecom Law"
+    }
+  ]
+}

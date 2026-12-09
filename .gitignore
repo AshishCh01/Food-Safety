@@ -19,3 +19,7 @@ Frontend/dist/
 .DS_Store
 
 docs/CLAUDE.md
+
+eval/results
+
+docs/
